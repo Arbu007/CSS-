@@ -1,0 +1,67 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+ html,body{
+    height: 100%;
+    width: 100%;
+ }
+@font-face {
+    font-family: Digital;
+    src: url(./Fonts/ORGANICAL\ PERSONAL\ USE.ttf );
+}
+@font-face {
+    font-family: Second;
+    src: url(./Fonts/SuperBalloon-Regular.ttf);
+}
+ #hero{
+        text-align: center;
+        background-image: url(./BG-Image/pexels-harrisonhaines-3536263.jpg);
+        background-position: center;
+        background-size: cover;
+        height: 100vh;
+    }
+ #container{
+    font-size: 35px;
+    font-weight: 900;
+    font-family: Digital;
+    /* color: #00e7ff; */
+    color: rgb(212, 227, 235);
+    margin-left: 200px;
+    margin-right: 260px;
+    margin-top: 80px;
+ }
+ h1{
+    font-size: 80px;
+    font-weight: 900;
+    text-shadow: 2px 4px 6px rgb(182, 143, 143);
+ }
+ button{
+       border: none;
+       font-size: 9px;
+       border-radius: 10px;
+       height: 20px;
+       width: 110px;
+       color: rgb(85, 71, 71);
+       font-style: italic;
+       font-weight: 800;
+       font-family: Second;
+       text-shadow: 2px 4px 6px black;
+       background-color: #141718;
+       box-shadow: 8px 10px 12px black;
+       margin-right: 80px;
+       margin-top: 40px;
+ }
+ a{
+    text-decoration: none;
+    color: inherit;
+ }
+ #child{
+  background: linear-gradient(to bottom, #FFD700 50%, #FF0000 50%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  text-shadow: 2px 4px 6px rgb(8, 2, 2);
+}
